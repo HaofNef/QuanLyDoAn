@@ -1,0 +1,28 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8" />
+    <title>@ViewData["Title"] - Quản trị</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+</head>
+<body>
+    <div class="d-flex">
+        <nav class="bg-dark text-white p-3" style="width:220px; min-height:100vh;">
+            <h5 class="mb-4">Quản trị viên</h5>
+            <ul class="nav flex-column">
+                <li class="nav-item"><a class="nav-link text-white" asp-area="Admin" asp-controller="Semester" asp-action="Index">Học kỳ</a></li>
+                <li class="nav-item"><a class="nav-link text-white" asp-area="Admin" asp-controller="Topic" asp-action="Index">Đề tài</a></li>
+                <li class="nav-item"><a class="nav-link text-white" asp-area="Admin" asp-controller="Student" asp-action="Index">Sinh viên</a></li>
+                <li class="nav-item"><a class="nav-link text-white" asp-area="Admin" asp-controller="Group" asp-action="Index">Chia nhóm</a></li>
+                <li class="nav-item"><a class="nav-link text-white" asp-area="Admin" asp-controller="Dashboard" asp-action="Index">Dashboard</a></li>
+            </ul>
+        </nav>
+        <main class="flex-fill p-4">
+            @RenderBody()
+        </main>
+    </div>
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

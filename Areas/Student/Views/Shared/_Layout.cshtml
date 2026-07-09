@@ -1,0 +1,25 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8" />
+    <title>@ViewData["Title"] - Sinh viên</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+        <div class="container">
+            <a class="navbar-brand" asp-area="Student" asp-controller="Group" asp-action="MyGroup">Đồ án môn học</a>
+            <ul class="navbar-nav">
+                <li class="nav-item"><a class="nav-link text-white" asp-area="Student" asp-controller="Group" asp-action="MyGroup">Nhóm của tôi</a></li>
+                <li class="nav-item"><a class="nav-link text-white" asp-area="Student" asp-controller="Submission" asp-action="MyHistory">Tiến độ</a></li>
+            </ul>
+        </div>
+    </nav>
+    <main class="container mt-4">
+        @RenderBody()
+    </main>
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>
